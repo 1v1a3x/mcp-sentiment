@@ -1,0 +1,8 @@
+<https://huggingface.co/learn/mcp-course/unit2/gradio-server>
+python -m venv venv
+source venv/bin/activate
+pip install "gradio[mcp]" textblob
+
+######## Create app.py with gradio
+######## You can also use $export GRADIO_MCP_SERVER=True
+

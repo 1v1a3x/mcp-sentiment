@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/master/assets/oh-my-opencode.schema.json",
+  "model": "zai-coding-plan/glm-4.7",
+  "agents": {
+    "sisyphus": {
+      "model": "zai-coding-plan/glm-4.7",
+      "description": "Основной оркестратор: отвечает за общую координацию задач и управление взаимодействием между другими агентами."
+    },
+    "plan": {
+      "model": "zai-coding-plan/glm-4.7",
+      "description":"планировщик и анализатор: анализирует код и формулирует план действий без внесения изменений в проект."
+    },
+    "general": {
+      "model": "zai-coding-plan/glm-4.5-flash",
+      "description":"универсальный вспомогательный агент: решает многозадачные запросы, может использовать инструменты и выполнять параллельные шаги."
+    },
+    "explore": {
+      "model": "zai-coding-plan/glm-4.5-flash",
+      "description": "исследователь кода: быстрый, только для чтения поиск по репозиторию и извлечение структуры кода."
+    },
+    "sisyphus-junior": {
+      "model": "zai-coding-plan/glm-4.5-flash",
+      "description": "помощник главного оркестратора/планировщика, более легковесный агент для подготовки планов."
+    },
+    "oracle": {
+      "model": "zai-coding-plan/glm-4.6",
+      "description": "стратегический советник: помогает с архитектурными решениями, анализом причин ошибок и рекомендациями."
+    },
+    "librarian": {
+      "model": "zai-coding-plan/glm-4.5-air",
+      "description": "стратегический советник: помогает с архитектурными решениями, анализом причин ошибок и рекомендациями."
+    },
+    "multimodal-looker": {
+      "model": "zai-coding-plan/glm-4.5v",
+      "description": "мультимодальный обзорщик: агент, который может обрабатывать и анализировать разные типы контента (текст, изображения)."
+    },
+    "metis": {
+      "model": "zai-coding-plan/glm-4.7",
+      "description": "консультант по планированию: помогает планировщику уточнять стратегию/детали плана."
+    },
+    "momus": {
+      "model": "zai-coding-plan/glm-4.7",
+      "description": "ревьювер плана: проверяет, оценивает и улучшает сформированный план."
+    },
+    "frontend-ui-ux-engineer": {
+      "model": "lmstudio/openai/gpt-oss-20b"
+    },
+    "document-writer": {
+      "model": "lmstudio/openai/gpt-oss-20b"
+    },
+    "custom-20b": {
+      "model": "lmstudio/openai/gpt-oss-20b"
+    },
+    "custom-120b": {
+      "model": "lmstudio/openai/gpt-oss-120b"
+    },
+    "custom-two": {
+      "model": "lmstudio2/openai/gpt-oss-20b"
+    },
+    "custom-three": {
+      "model": "lmstudio/gemma-3-12b-it-qat"
+    }
+  }
+}
